@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="90" y1="70" x2="440" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"></stop>
+      <stop offset="1" stop-color="#0284C7"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="48" y="48" width="416" height="416" rx="132" fill="url(#g)"></rect>
+
+  <!-- highlight bubbles -->
+  <circle cx="170" cy="158" r="34" fill="white" opacity="0.18"></circle>
+  <circle cx="360" cy="362" r="26" fill="white" opacity="0.12"></circle>
+
+  <!-- cat head (simple) -->
+  <path d="M176 242 L214 186 L246 224 C250 228 262 228 266 224 L298 186 L336 242
+           C356 272 356 322 330 350 C304 378 268 394 256 394 C244 394 208 378 182 350
+           C156 322 156 272 176 242Z" fill="white" opacity="0.95"></path>
+
+  <!-- eyes -->
+  <circle cx="218" cy="298" r="10" fill="#0284C7" opacity="0.92"></circle>
+  <circle cx="294" cy="298" r="10" fill="#0284C7" opacity="0.92"></circle>
+
+  <!-- nose -->
+  <path d="M256 314 L244 330 L268 330 Z" fill="#0284C7" opacity="0.9"></path>
+
+  <!-- whiskers -->
+  <path d="M196 328 H150 M196 344 H146 M316 328 H362 M316 344 H366" stroke="#0284C7" stroke-width="10" stroke-linecap="round" opacity="0.75"></path>
+</svg>
