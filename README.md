@@ -3,6 +3,8 @@
 </p>
 # Sistem Pakar Diagnosa Penyakit Kucing (Flutter) — Forward Chaining
 
+Case study: [rmtemplate.com/explore/catcare](https://rmtemplate.com/explore/catcare)
+
 Aplikasi **sistem pakar berbasis Flutter** untuk membantu pemilik kucing **mendeteksi dini** kemungkinan penyakit berdasarkan **gejala yang terlihat**, menggunakan metode **Forward Chaining (IF–THEN rules)**.
 
 **Kata Kunci:** Aplikasi Mobile, Forward Chaining, Sistem Pakar  
